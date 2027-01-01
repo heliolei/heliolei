@@ -24,3 +24,9 @@ and the others are staff lines that each take one work order at a time.
   is waiting for me
 - Skills for starting a session, handing work to a line, and wrapping up
 - Plain files on disk: no server, no account, nothing leaves the machine
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/lei-cai-03319515a/) ·
+[lei.cai.ensam@gmail.com](mailto:lei.cai.ensam@gmail.com) ·
+[lei.cai.ensam@outlook.com](mailto:lei.cai.ensam@outlook.com)
